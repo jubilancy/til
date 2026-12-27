@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/til.css' | relative_url }}?v={{ site.github.build_revision }}">
+  <script>
+    var saved = null;
+    try { saved = localStorage.getItem("theme"); } catch (e) {}
+    var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="site-title" href="{{ '/' | relative_url }}">til.glosse.me</a>
+      <nav>
+        <a href="https://glosse.me/">glosse.me</a>
+        <a href="{{ site.github.repository_url }}">source</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark">◐</button>
+      </nav>
+    </header>
+    <main class="{% if page.url == '/' %}home{% else %}prose{% endif %}">
+      {{ content }}
+    </main>
+  </div>
+  <footer>Notes by Simon Willison, from <a href="https://github.com/simonw/til">simonw/til</a></footer>
+  <script>
+    document.querySelector(".theme-toggle").addEventListener("click", function () {
+      var root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+    // Home page rows: title on the left, date on the right.
+    document.querySelectorAll(".home li").forEach(function (li) {
+      var link = li.querySelector("a"), rest = link && link.nextSibling;
+      var date = rest && rest.textContent.match(/\d{4}-\d{2}-\d{2}/);
+      if (!date) return;
+      var span = document.createElement("span");
+      span.className = "date";
+      span.textContent = date[0];
+      li.replaceChild(span, rest);
+      li.parentNode.classList.add("link-list");
+    });
+  </script>
+</body>
+</html>

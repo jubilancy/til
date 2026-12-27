@@ -22,7 +22,9 @@ if __name__ == "__main__":
         for row in rows:
             index.append(
                 "* [{title}]({url}) - {date}".format(
-                    date=row["created"].split("T")[0], **row
+                    date=row["created"].split("T")[0],
+                    title=row["title"],
+                    url=row["url"].split("/blob/main/")[-1],
                 )
             )
         index.append("")

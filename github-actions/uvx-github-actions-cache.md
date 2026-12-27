@@ -1,4 +1,5 @@
 # Using uvx in GitHub Actions in a cache-friendly way
+<!-- {% raw %} -->
 
 I often find myself wanting to run a quick Python tool inside of GitHub Actions using `uvx name-of-tool` - but I don't want that to result in a network request to PyPI every time the workflow runs. I want the tool to be fetched the first time and then reused from the GitHub Actions cache for subsequent runs.
 
@@ -76,3 +77,4 @@ This block here enforces that the cache is used correctly:
 Setting that `UV_OFFLINE=1` environment variable causes `uvx tool-name` to fail if the tool has not been previously installed. We only run that if we got a cache hit from the GitHub Actions cache.
 
 This means that if you add a new tool to the workflow without also bumping the `UV_EXCLUDE_NEWER` date you'll get an error.
+<!-- {% endraw %} -->

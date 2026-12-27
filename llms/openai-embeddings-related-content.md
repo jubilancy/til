@@ -1,4 +1,5 @@
 # Storing and serving related documents with openai-to-sqlite and embeddings
+<!-- {% raw %} -->
 
 I decide to upgrade the related articles feature on my TILs site. Previously I calculated these [using full-text search](https://til.simonwillison.net/sqlite/related-content), but I wanted to try out a new trick using OpenAI embeddings for document similarity instead.
 
@@ -261,3 +262,4 @@ Here are the top results, produced by [this variant of the query](https://til.si
 - [Natural Earth in SpatiaLite and Datasette](https://til.simonwillison.net/gis/natural-earth-in-spatialite-and-datasette) and [Viewing GeoPackage data with SpatiaLite and Datasette](https://til.simonwillison.net/spatialite/viewing-geopackage-data-with-spatialite-and-datasette) - 0.890347975677207
 - [Storing and serving related documents with openai-to-sqlite and embeddings](https://til.simonwillison.net/llms/openai-embeddings-related-content) and [Related content with SQLite FTS and a Datasette template function](https://til.simonwillison.net/sqlite/related-content) - 0.890192078305175
 - [Bulk fetching repository details with the GitHub GraphQL API](https://til.simonwillison.net/github/bulk-repo-github-graphql) and [Searching for repositories by topic using the GitHub GraphQL API](https://til.simonwillison.net/github/graphql-search-topics) - 0.88994714155856
+<!-- {% endraw %} -->

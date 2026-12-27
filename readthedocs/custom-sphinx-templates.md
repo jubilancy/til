@@ -1,4 +1,5 @@
 # Using custom Sphinx templates on Read the Docs
+<!-- {% raw %} -->
 
 I wanted to make a small customization to one of my documentation templates on Read the Docs.
 
@@ -37,3 +38,4 @@ Here's the `layout.html` template I used:
 {% endblock %}
 ```
 See https://github.com/simonw/datasette/tree/main/docs for the full documentation layout - the only thing I had to change to get this custom template was adding the new `_templates` folder and the `layout.html` file.
+<!-- {% endraw %} -->

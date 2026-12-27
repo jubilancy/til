@@ -1,4 +1,5 @@
 # Turning on Jinja autoescaping when using Template() directly
+<!-- {% raw %} -->
 
 Jinja autoescaping is turned off by default. Coming from Django this frequently catches me out.
 
@@ -26,3 +27,4 @@ print(template.render({"name": "Simon & Cleo"}))
 # Output: <p>Hello Simon &amp; Cleo</p>
 ```
 Here's the [Template class constructor](https://github.com/pallets/jinja/blob/2.11.2/src/jinja2/environment.py#L984-L1005).
+<!-- {% endraw %} -->

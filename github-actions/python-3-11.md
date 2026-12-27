@@ -1,4 +1,5 @@
 # Testing against Python 3.11 preview using GitHub Actions
+<!-- {% raw %} -->
 
 I decided to run my CI tests against the Python 3.11 preview, to avoid the problem I had when Python 3.10 came out with [a bug that affected Datasette](https://simonwillison.net/2021/Oct/9/finding-and-reporting-a-bug/).
 
@@ -31,3 +32,4 @@ jobs:
 ```
 Here's the [full workflow](https://github.com/simonw/datasette/blob/a9d8824617268c4d214dd3be2174ac452044f737/.github/workflows/test.yml).
 
+<!-- {% endraw %} -->

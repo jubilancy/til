@@ -1,4 +1,5 @@
 # Running cog automatically against GitHub pull requests
+<!-- {% raw %} -->
 
 I really like [Cog](https://nedbatchelder.com/code/cog/) ([previously](https://til.simonwillison.net/python/cog-to-update-help-in-readme)) as a tool for automating aspects of my Python project documentation - things like the SQL schemas shown on the [LLM logging page](https://llm.datasette.io/en/latest/logging.html#sql-schema).
 
@@ -63,3 +64,4 @@ Using that `user.email` and `user.name` causes the bot to get a nice icon of its
 ![List of commits on GitHub - the last one reads Ran cog and shows a GitHub avatar icon](https://github.com/user-attachments/assets/d4a59c91-8ad4-46a6-9e85-74a53badf766)
 
 Squash-merging the PR causes the bot to be [credited as a co-author](https://github.com/simonw/llm/commit/febbc04fb6d847bd35ce5ba0156ef010f5894564).
+<!-- {% endraw %} -->

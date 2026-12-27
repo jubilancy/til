@@ -1,4 +1,5 @@
 # Set environment variables for all steps in a GitHub Action
+<!-- {% raw %} -->
 
 From [this example](https://github.com/GoogleCloudPlatform/github-actions/blob/20c294aabd5331f9f7b8a26e6075d41c31ce5e0d/example-workflows/cloud-run/.github/workflows/cloud-run.yml) I learned that you can set environment variables such that they will be available in ALL jobs once at the top of a workflow:
 
@@ -24,3 +25,4 @@ I had previously been using this [much more verbose pattern](https://github.com/
         BIGLOCAL_TOKEN: ${{ secrets.BIGLOCAL_TOKEN }}
       run: python fetch_projects.py dbs/biglocal.db $BIGLOCAL_TOKEN --contact ...
 ```
+<!-- {% endraw %} -->

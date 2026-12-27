@@ -1,4 +1,5 @@
 # Using a Tailscale exit node with GitHub Actions
+<!-- {% raw %} -->
 
 For an (ethical) [scraping project](https://github.com/simonw/scrape-doge-gov) I found that my low-volume scraper was working from my laptop but was being blocked by Cloudflare when I attempted to run it in GitHub Actions, presumably because the GitHub Actions IP range was disallowed.
 
@@ -133,3 +134,4 @@ Bill Mill gave me [some great feedback](https://hachyderm.io/@llimllib/114051109
           timeout 5m sudo -E tailscale set --exit-node=apple-tv --exit-node-allow-lan-access=true
 ```
 I had to look up that `sudo -E` option - it's short for `--preserve-env` and causes the user's current environment to be inherited by the command that is running with elevated privileges.
+<!-- {% endraw %} -->

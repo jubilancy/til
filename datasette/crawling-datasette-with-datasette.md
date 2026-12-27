@@ -1,4 +1,5 @@
 # Crawling Datasette with Datasette
+<!-- {% raw %} -->
 
 I wanted to add the new tutorials on https://datasette.io/tutorials to the search index that is used by the https://datasette.io/-/beta search engine.
 
@@ -84,3 +85,4 @@ content.db:
             <p>{{ display.snippet|safe }}</p>
 ```
 See [Building a search engine for datasette.io](https://simonwillison.net/2020/Dec/19/dogsheep-beta/) for more details on exactly how this works.
+<!-- {% endraw %} -->

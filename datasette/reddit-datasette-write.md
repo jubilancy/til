@@ -1,4 +1,5 @@
 # Scraping Reddit and writing data to the Datasette write API
+<!-- {% raw %} -->
 
 Today I built a system for monitoring Reddit for new posts that link to various domains that I own.
 
@@ -153,3 +154,4 @@ https://simon.datasette.cloud/data/reddit_posts_atom
 Or subscribe to the Atom feed here:
 
 https://simon.datasette.cloud/data/reddit_posts_atom.atom
+<!-- {% endraw %} -->

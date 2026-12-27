@@ -1,4 +1,5 @@
 # Custom Jinja template tags with attributes
+<!-- {% raw %} -->
 
 I decided to implement a custom Jinja template block tag for my [datasette-render-markdown](https://datasette.io/plugins/datasette-render-markdown) plugin. I wanted the tag to work like this:
 
@@ -206,3 +207,4 @@ I don't know why I had to do it this way, and I'd be delighted to find a cleaner
 ## The finished code
 
 You can see the finished code [here](https://github.com/simonw/datasette-render-markdown/blob/2.2/datasette_render_markdown/__init__.py#L101-L176C41) in the `datasette-render-markdown` GitHub repository.
+<!-- {% endraw %} -->

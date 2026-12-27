@@ -1,4 +1,5 @@
 # Programatically accessing Heroku PostgreSQL from GitHub Actions
+<!-- {% raw %} -->
 
 My [db-to-sqlite](https://github.com/simonw/db-to-sqlite) tool can connect to a PostgreSQL database, export all of the content and write it to a SQLite database file on disk.
 
@@ -44,3 +45,4 @@ Here's a fragment of my action workflow that creates the SQLite database pulling
           --table django_content_type \
           --table redirects_redirect
 ```
+<!-- {% endraw %} -->

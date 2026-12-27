@@ -1,4 +1,5 @@
 # Building Mastodon bots with GitHub Actions and toot
+<!-- {% raw %} -->
 
 Twitter [announced today](https://twitter.com/TwitterDev/status/1621026986784337922) that they'll be ending free API access for bots.
 
@@ -165,3 +166,4 @@ And the `requirements.txt` file:
 shot-scraper
 toot
 ```
+<!-- {% endraw %} -->

@@ -1,4 +1,5 @@
 # The most basic possible Hugo site
+<!-- {% raw %} -->
 
 With [Claude's help](https://gist.github.com/simonw/6f7b6a40713b36749da845065985bb28) I figured out what I think is the most basic version of a static site generated using [Hugo](https://gohugo.io/).
 
@@ -203,3 +204,4 @@ disableKinds = ['taxonomy', 'term']
 Running `hugo build` rewrites the `sitemap.xml` and `index.xml` files to use the correct domain name.
 
 I haven't actually deployed a Hugo site yet, but I expect I'll try this using either [GitHub Pages](https://pages.github.com/) or [Netlify](https://www.netlify.com/) or [Cloudflare Pages](https://pages.cloudflare.com/) soon.
+<!-- {% endraw %} -->

@@ -1,4 +1,5 @@
 # Formatting thousands in Jinja
+<!-- {% raw %} -->
 
 Here's how to format a number in Jinja with commas for thousands, without needing any custom filters or template functions:
 
@@ -15,3 +16,4 @@ Bonus: here's how to display a different pluralization of "row" if there is a si
 Outputs:
 
     179,119 rows
+<!-- {% endraw %} -->

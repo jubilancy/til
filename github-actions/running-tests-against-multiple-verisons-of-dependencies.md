@@ -1,4 +1,5 @@
 # Running tests against multiple versions of a Python dependency in GitHub Actions
+<!-- {% raw %} -->
 
 My [datasette-export-notebook](https://github.com/simonw/datasette-export-notebook) plugin worked fine in the stable release of Datasette, currently version [0.64.3](https://docs.datasette.io/en/stable/changelog.html#v0-64-3), but failed in the Datasette 1.0 alphas. Here's the [issue describing the problem](https://github.com/simonw/datasette-export-notebook/issues/17).
 
@@ -66,3 +67,4 @@ platform darwin -- Python 3.9.17, pytest-7.4.2, pluggy-1.3.0
 Datasette: 1.0a6
 rootdir: /Users/...
 ```
+<!-- {% endraw %} -->

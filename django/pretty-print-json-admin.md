@@ -1,4 +1,5 @@
 # Pretty-printing all read-only JSON in the Django admin
+<!-- {% raw %} -->
 
 I have a bunch of models with JSON fields that are marked as read-only in the Django admin - usually because they're recording the raw JSON that was imported from an API somewhere to create an object, for debugging purposes.
 
@@ -28,3 +29,4 @@ Array.from(document.querySelectorAll('div.readonly')).forEach(div => {
 This JavaScript will execute on every Django change form page, scanning for `div.readonly`, checking to see if the div contains a valid JSON value and pretty-printing it using JavaScript if it does.
 
 It's a cheap hack and it works great.
+<!-- {% endraw %} -->

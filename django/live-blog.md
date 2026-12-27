@@ -1,4 +1,5 @@
 # Building an automatically updating live blog in Django
+<!-- {% raw %} -->
 
 OpenAI's DevDay event yesterday (October 1st 2024) didn’t invite press (as far as I can tell), didn’t livestream the event and didn’t allow audience livestreaming either. I made a last minute decision [to live blog the event](https://simonwillison.net/2024/Oct/1/openai-devday-2024-live-blog/) myself.
 
@@ -427,3 +428,4 @@ cf-ray: 8cc5a7798a6cf957-SJC
 I used the new macOS screen tiling options to position my Django Admin window next to my live blog page so I could check that my hand-edited HTML wasn't breaking anything - my setup ended up looking like this:
 
 <img src="https://static.simonwillison.net/static/2024/liveblog-demo.gif" alt="Two browser windows next to each other, on the left is the Django admin adding a live update item  with a content field and associated with an entry ID, on the right is my blog entry which updates live">
+<!-- {% endraw %} -->

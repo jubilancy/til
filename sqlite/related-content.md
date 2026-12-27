@@ -1,4 +1,5 @@
 # Related content with SQLite FTS and a Datasette template function
+<!-- {% raw %} -->
 
 Today I added "related TILs" to this TIL website - so each TIL now shows five related TILs at the bottom of the page.
 
@@ -137,3 +138,4 @@ def extra_template_vars(request, datasette):
     }
 ```
 Here's [the full code](https://github.com/simonw/til/blob/cb62b8ab4c7b26ec7a895adea7f2d405b48686ba/plugins/template_vars.py) for that plugin, which also registers some other template functions.
+<!-- {% endraw %} -->

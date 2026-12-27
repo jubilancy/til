@@ -1,4 +1,5 @@
 # Signing and notarizing an Electron app for distribution using GitHub Actions
+<!-- {% raw %} -->
 
 I had to figure this out for [Datasette Desktop](https://github.com/simonw/datasette-app).
 
@@ -273,3 +274,4 @@ The original issue threads in which I figured this stuff out are:
 - [Get an Apple developer certificate #45](https://github.com/simonw/datasette-app/issues/45)
 - [Work out how to notarize the macOS application #50](https://github.com/simonw/datasette-app/issues/50)
 - [GitHub Actions workflow for creating packages for releases #51](https://github.com/simonw/datasette-app/issues/51)
+<!-- {% endraw %} -->

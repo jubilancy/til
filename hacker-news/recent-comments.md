@@ -1,4 +1,5 @@
 # How to read Hacker News threads with most recent comments first
+<!-- {% raw %} -->
 
 [Hacker News](https://news.ycombinator.com/) displays comments in a tree. This can be frustrating if you want to keep track of a particular conversation, as you constantly have to seek through the tree to find the latest comment.
 
@@ -224,3 +225,4 @@ datasette comments.db
 
 I'm going to stick with the Algolia solution in the future.
 
+<!-- {% endraw %} -->

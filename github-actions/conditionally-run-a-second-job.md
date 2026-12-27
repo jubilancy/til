@@ -1,4 +1,5 @@
 # Conditionally running a second job in a GitHub Actions workflow
+<!-- {% raw %} -->
 
 My [simonwillisonblog-backup workflow](https://github.com/simonw/simonwillisonblog-backup/blob/main/.github/workflows/backup.yml) periodically creates a JSON backup of my  blog's PostgreSQL database, using [db-to-sqlite](https://datasette.io/tools/db-to-sqlite) and [sqlite-diffable](https://datasette.io/tools/sqlite-diffable). It then commits any changes back to the repo using this pattern:
 
@@ -73,3 +74,4 @@ on:
 This configuration adds the following UI which I can use to manually trigger the workflow:
 
 ![Screenshot of the UI showing the force_deploy checkbox](https://user-images.githubusercontent.com/9599/178353732-77e58ddd-c78c-4032-aeea-cb388bac8ec6.jpg)
+<!-- {% endraw %} -->

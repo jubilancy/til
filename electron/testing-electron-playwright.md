@@ -1,4 +1,5 @@
 # Testing Electron apps with Playwright and GitHub Actions
+<!-- {% raw %} -->
 
 Yesterday [I figured out (issue 133)](https://github.com/simonw/datasette-app/issues/133) how to use Playwright to run tests against my Electron app, and then execute those tests in CI using GitHub Actions, for my [datasett-app](https://github.com/simonw/datasette-app) repo for my [Datasette Desktop](https://datasette.io/desktop) macOS application.
 
@@ -122,3 +123,4 @@ This workflow configures NPM caching to avoid downloading everything every time,
 
 Those videos end up attached to the workflow run as an artifact that can be downloaded and viewed locally.
 
+<!-- {% endraw %} -->

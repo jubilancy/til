@@ -1,4 +1,5 @@
 # GitHub Actions, Issues and Pages to build a daily planner
+<!-- {% raw %} -->
 
 I'm trying a new thing: a private daily planner, where each day I note down my goals for the day and make notes on my progress towards them as the day progresses.
 
@@ -258,3 +259,4 @@ Now, any time I hit `Command+N` in Firefox I get a browser window that loads htt
 I love throwing together little custom applications like this on top of GitHub Actions and GitHub Pages.
 
 I also love that I didn't have to write much code for this at all - ChatGPT is good enough at both GitHub Actions syntax and HTML and JavaScript that I could get it to do 80% of the work for me.
+<!-- {% endraw %} -->

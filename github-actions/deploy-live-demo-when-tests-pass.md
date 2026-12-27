@@ -1,4 +1,5 @@
 # Deploying a live Datasette demo when the tests pass
+<!-- {% raw %} -->
 
 I've implemented this pattern a bunch of times now - here's the version I've settled on for my [datasette-auth0 plugin](https://github.com/simonw/datasette-auth0) repository.
 
@@ -113,3 +114,4 @@ datasette publish cloudrun fixtures.db \
           --scope datasette
 ```
 The `--token $VERCEL_TOKEN` passes a token created in the Vercel dashboard. I needed `--scope datasette` here because I was deploying to a Vercel team of that name - if deploying to your personal account you can leave this off.
+<!-- {% endraw %} -->

@@ -1,4 +1,5 @@
 # Workaround for google-github-actions/setup-gcloud errors
+<!-- {% raw %} -->
 
 I used the [google-github-actions/setup-gcloud](https://github.com/google-github-actions/setup-gcloud) action in all of my GitHub Actions workflows that deploy applications to Cloud Run.
 
@@ -94,3 +95,4 @@ So I'm sticking with `v0` until I have time to figure that problem out too.
 
 - https://github.com/simonw/datasette/issues/1923
 - https://github.com/simonw/datasette.io/issues/127
+<!-- {% endraw %} -->

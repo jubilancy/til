@@ -1,4 +1,5 @@
 # Check spelling using codespell
+<!-- {% raw %} -->
 
 Today I discovered [codespell](https://github.com/codespell-project/codespell/) via [this Rich commit](https://github.com/willmcgugan/rich/commit/9c12a4537499797c43725fff5276ef0da62423ef#diff-ce84a1b2c9eb4ab3ea22f610cad7111cb9a2f66365c3b24679901376a2a73ab2). `codespell` is a really simple spell checker that can be run locally or incorporated into a CI flow.
 
@@ -73,3 +74,4 @@ jobs:
 Now any push or pull request will have the spell checker applied to it, and will fail if any new incorrectly spelled words are detected.
 
 Here's [the full PR](https://github.com/simonw/datasette/pull/1418) where I added this to Datasette, and [the commit](https://github.com/simonw/sqlite-utils/commit/991cf56ae2840aaefda2af828a5c40396d2506ca) where I added this to `sqlite-utils`.
+<!-- {% endraw %} -->

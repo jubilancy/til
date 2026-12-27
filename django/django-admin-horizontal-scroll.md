@@ -1,4 +1,5 @@
 # Usable horizontal scrollbars in the Django admin for mouse users
+<!-- {% raw %} -->
 
 I got a complaint from a Windows-with-mouse user of a Django admin project I'm working on: they couldn't see the right hand columns in a table without scrolling horizontally, but since the horizontal scrollbar was only available at the bottom of the page they had to scroll all the way to the bottom first in order to scroll sideways.
 
@@ -52,3 +53,4 @@ I added this code to my project's custom `admin/base_site.html` template, which 
 The end result looks like this:
 
 <img width="1355" alt="Select_county_to_change___VIAL_admin" src="https://user-images.githubusercontent.com/9599/115450508-d4c6cd00-a1d0-11eb-8efd-5561a630337c.png">
+<!-- {% endraw %} -->

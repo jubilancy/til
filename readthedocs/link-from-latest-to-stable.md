@@ -1,4 +1,5 @@
 # Linking from /latest/ to /stable/ on Read The Docs
+<!-- {% raw %} -->
 
 [Read The Docs](https://readthedocs.org/) has a handy feature where documentation for older versions will automatically link to the latest release, for example [on this page](https://docs.datasette.io/en/0.56/spatialite.html):
 
@@ -75,3 +76,4 @@ versionwarning_body_selector = 'div[itemprop="articleBody"]'
 I decided to stick with my version, mainly because I like the `fetch()` solution I used.
 
 GitHub issue: [ Documentation should clarify /stable/ vs /latest/ #1608](https://github.com/simonw/datasette/issues/1608)
+<!-- {% endraw %} -->

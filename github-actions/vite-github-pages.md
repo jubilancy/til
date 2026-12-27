@@ -1,4 +1,5 @@
 # Serving a JavaScript project built using Vite from GitHub Pages
+<!-- {% raw %} -->
 
 I figured out how to serve a JavaScript project built using [Vite](https://vitejs.dev/) using GitHub Pages and a custom build script that runs using GitHub Actions.
 
@@ -132,3 +133,4 @@ Vite has a [public directory](https://vitejs.dev/guide/assets.html#the-public-di
 ## The final result
 
 You can see the resulting repo at https://github.com/simonw/hmb-map/ - the GitHub Pages site it deploys is at https://simonw.github.io/hmb-map/
+<!-- {% endraw %} -->

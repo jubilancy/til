@@ -1,4 +1,5 @@
 # Using S3 triggers to maintain a list of files in DynamoDB
+<!-- {% raw %} -->
 
 This is a three-quarters-baked experiment that I ran this morning. I'm interested in efficiently tracking which new files have been added to an S3 bucket, where that bucket could potentially hold millions of items.
 
@@ -463,3 +464,4 @@ I wanted to clean up after myself, so I figured out how to run the `aws` CLI com
 uvx --with awscli aws s3 rb s3://simon-magic-bucket-6 --force
 ```
 The `--force` option allows this to work even with buckets that aren't empty - it deletes each key first before deleting the bucket.
+<!-- {% endraw %} -->

@@ -1,4 +1,5 @@
 # Installing different PostgreSQL server versions in GitHub Actions
+<!-- {% raw %} -->
 
 The GitHub Actions `ubuntu-latest` default runner currently includes an installation of PostgreSQL 13. The server is not running by default but you can interact with it like this:
 ```
@@ -44,3 +45,4 @@ jobs:
         pytest
 ```
 I modified my tests to call the `postgres` and `initdb` binaries specified by the `POSTGRESQL_PATH` and `INITDB_PATH` environment variables.
+<!-- {% endraw %} -->

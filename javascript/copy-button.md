@@ -1,4 +1,5 @@
 # Implementing a "copy to clipboard" button
+<!-- {% raw %} -->
 
 I had to figure this out while building [datasette-copyable](https://github.com/simonw/datasette-copyable/) - demo [here](https://covid-19.datasettes.com/covid/ny_times_us_counties.copyable?state=Texas&county=Harris).
 
@@ -44,3 +45,4 @@ p.appendChild(button);
 p.insertAdjacentElement("afterbegin", button);
 </script>
 ```
+<!-- {% endraw %} -->

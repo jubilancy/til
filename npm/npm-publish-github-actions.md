@@ -1,4 +1,5 @@
 # Publishing a simple client-side JavaScript package to npm with GitHub Actions
+<!-- {% raw %} -->
 
 Here's what I learned about publishing a single file JavaScript package to NPM for my [Prompts.js](https://simonwillison.net/2024/Dec/7/prompts-js/) project.
 
@@ -103,3 +104,4 @@ Set that in GitHub Actions as a secret called `NPM_TOKEN` and now you can publis
 
 1. Update the version number in `package.json`
 2. Create a new release on GitHub with a tag that matches the version number
+<!-- {% endraw %} -->

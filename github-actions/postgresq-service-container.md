@@ -1,4 +1,5 @@
 # Running tests against PostgreSQL in a service container
+<!-- {% raw %} -->
 
 I wanted to run some Django tests - using `pytest-django` and with Django configured to pick up the `DATABASE_URL` environment variable via [dj-database-url](https://github.com/jacobian/dj-database-url) - against a PostgreSQL server running in GitHub Actions.
 
@@ -72,3 +73,4 @@ I had to figure this out against MySQL as well for `db-to-sqlite` - here's [the 
         MYSQL_TEST_DB_CONNECTION: mysql://root@127.0.0.1:${{ job.services.mysql.ports['3306'] }}/test_db_to_sqlite
       run: pytest -vv
 ```
+<!-- {% endraw %} -->

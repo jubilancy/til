@@ -1,4 +1,5 @@
 # Using Prettier to check JavaScript code style in GitHub Actions
+<!-- {% raw %} -->
 
 I [decided](https://github.com/simonw/datasette/issues/1166) to adopt [Prettier](https://prettier.io/) as the JavaScript code style for Datasette, based on my success with [Black](https://github.com/psf/black) for Python code.
 
@@ -43,3 +44,4 @@ The `npx prettier --check 'datasette/static/*[!.min].js'` line ensures that pret
 I'm using `npx` to run Prettier which installs it if it is missing - as far as I can tell `npx` respects the `.npm` cache so I'm using that to avoid downloading a new copy of Prettier every time. **UPDATE:** Apparently it doesn't, see [#1169](https://github.com/simonw/datasette/issues/1169)
 
 I decided to use the hash of the `prettier.yml` file itself as the key for the cached data, so any time I change the workflow it should invalidate the cache.
+<!-- {% endraw %} -->

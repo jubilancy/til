@@ -1,4 +1,5 @@
 # Optimizing PNGs in GitHub Actions using Oxipng
+<!-- {% raw %} -->
 
 My [datasette-screenshots](https://github.com/simonw/datasette-screenshots) repository generates screenshots of [Datasette](https://datasette.io/) using my [shot-scraper](https://github.com/simonw/shot-scraper) tool, for people who need them for articles or similar.
 
@@ -84,3 +85,4 @@ It reduced the size of all three of my screenshots:
 - [sql-query.png](https://github.com/simonw/datasette-screenshots/blob/main/sql-query.png) from 235KB to 169KB
 
 [This commit](https://github.com/simonw/datasette-screenshots/commit/0b7ccd8fe1c0fdc3714d768659a88bae1fa69ca4) shows the difference and lets you compare both images.
+<!-- {% endraw %} -->

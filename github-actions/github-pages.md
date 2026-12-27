@@ -1,4 +1,5 @@
 # Building and deploying a custom site using GitHub Actions and GitHub Pages
+<!-- {% raw %} -->
 
 I figured out a minimal pattern for building a completely custom website using GitHub Actions and deploying the result to GitHub Pages.
 
@@ -59,3 +60,4 @@ You can combine this trick with scheduled workflows and [Git scraping](https://s
 I'm using it to publish [an Atom feed](https://simonw.github.io/recent-california-brown-pelicans/atom.xml) of recent California Brown Pelicans sightings on [iNaturalist](https://www.inaturalist.org/) in my [simonw/recent-california-brown-pelicans](https://github.com/simonw/recent-california-brown-pelicans) repository.
 
 I also use it to publish my [tools.simonwillison.net](https://tools.simonwillison.net/) site with a custom [colophon](https://tools.simonwillison.net/colophon) page - see [this post](https://simonwillison.net/2025/Mar/11/using-llms-for-code/#a-detailed-example) for details.
+<!-- {% endraw %} -->

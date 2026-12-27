@@ -1,4 +1,5 @@
 # Publish releases to PyPI from GitHub Actions without a password or token
+<!-- {% raw %} -->
 
 I published a package to [PyPI](https://pypi.org) today using their [Trusted Publishers](https://docs.pypi.org/trusted-publishers/) mechanism for the first time.
 
@@ -167,3 +168,4 @@ The PyPI form looked like this:
 
 ![Add a new publisher form. Owner (required) simonw. Repository name (required) datasette-edit-templates. Workflow name (required) publish.yml Environment name (optional) release.](https://github.com/simonw/til/assets/9599/4a790f99-1741-42f0-b067-37585e4b5fa5)
 
+<!-- {% endraw %} -->

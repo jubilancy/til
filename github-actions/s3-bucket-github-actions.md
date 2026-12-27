@@ -1,4 +1,5 @@
 # Storing files in an S3 bucket between GitHub Actions runs
+<!-- {% raw %} -->
 
 For my [git-history live demos](https://github.com/simonw/git-history/issues/30) I needed to store quite large files (~200MB SQLite databases) in between GitHub Actions runs, to avoid having to recreate the entire file from scratch every time.
 
@@ -60,3 +61,4 @@ My step to upload the generated files to the bucket looks like this:
 Here I'm passing through the repository secrets as environment variables that `s3-credentials put-object` can then use.
 
 Full workflow is here: https://github.com/simonw/git-history/blob/main/.github/workflows/deploy-demos.yml
+<!-- {% endraw %} -->

@@ -1,4 +1,5 @@
 # Syntax highlighted code examples in Datasette
+<!-- {% raw %} -->
 
 I wanted to add syntax highlighting to the new tutorial [Data analysis with SQLite and Python](https://datasette.io/tutorials/data-analysis).
 
@@ -71,3 +72,4 @@ pygmentize -f html -S sas -a .codehilite
 ```
 Both of those will output the CSS you need to add to your stylesheet to style the syntax highlighted text.
 
+<!-- {% endraw %} -->

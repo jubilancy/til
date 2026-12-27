@@ -1,4 +1,5 @@
 # Updating stable docs in ReadTheDocs without pushing a release
+<!-- {% raw %} -->
 
 I use [ReadTheDocs](https://readthedocs.org/) for several of my projects. It's fantastic: among other things, it makes it easy to publish the documentation for my latest `main` branch at `/latest/` and the documentation for my latest release at `/stable/` (as well as maintain archived tag URLs for every prior release). 
 
@@ -266,3 +267,4 @@ And that should be it! With this workflow in place and ReadTheDocs configured th
 - In any commit that updates a page of documentation where you want that entire page to be updated in the `/stable/` documentation, add `!stable-docs` to the commit message. The workflow will copy the full page content into the `stable` branch and trigger a new build.
 
 I'm using this pattern for my [simonw/llm](https://github.com/simonw/llm) repository now, and I expect to upgrade other repositories to it soon.
+<!-- {% endraw %} -->

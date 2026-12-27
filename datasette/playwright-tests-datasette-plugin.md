@@ -1,4 +1,5 @@
 # Writing Playwright tests for a Datasette Plugin
+<!-- {% raw %} -->
 
 I really like [Playwright](https://playwright.dev/) for writing automated tests for web applications using a headless browser. It's pretty easy to install and run, and it works well in GitHub Actions.
 
@@ -202,3 +203,4 @@ jobs:
         pytest
 ```
 This workflow configures caching for Playwright browsers, to ensure that `playwright install` only downloads the browser binaries the first time the workflow is executed.
+<!-- {% endraw %} -->

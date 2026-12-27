@@ -1,4 +1,5 @@
 # Building a blog in Django
+<!-- {% raw %} -->
 
 We launched the [Datasette Cloud blog](https://www.datasette.cloud/blog/) today. The Datasette Cloud site itself is a Django app - it uses Django and PostgreSQL to manage accounts, teams and soon billing and payments, then launches dedicated containers running Datasette for each customer.
 
@@ -367,3 +368,4 @@ def test_atom_feed(client, five_entries):
 Check it out at https://www.datasette.cloud/blog/
 
 Consider the code snippets in this TIL licensed under [Apache License, Version 2.0](https://opensource.org/license/apache-2-0/).
+<!-- {% endraw %} -->

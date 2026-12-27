@@ -1,4 +1,5 @@
 # Dump out all GitHub Actions context
+<!-- {% raw %} -->
 
 Useful for seeing what's available for `if: ` conditions (see [context and expression syntax](https://help.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions)).
 
@@ -36,3 +37,4 @@ jobs:
           MATRIX_CONTEXT: ${{ toJson(matrix) }}
         run: echo "$MATRIX_CONTEXT"
 ```
+<!-- {% endraw %} -->

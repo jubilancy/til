@@ -1,4 +1,5 @@
 # Useful Markdown extensions in Python
+<!-- {% raw %} -->
 
 I wanted to render some markdown in Python but with the following extra features:
 
@@ -45,3 +46,4 @@ And in the `docs.html` template:
 {{ content|safe }}
 {% endblock %}
 ```
+<!-- {% endraw %} -->

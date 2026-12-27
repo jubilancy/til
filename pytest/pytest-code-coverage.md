@@ -1,4 +1,5 @@
 # Code coverage using pytest and codecov.io
+<!-- {% raw %} -->
 
 I got my [asgi-csrf](https://github.com/simonw/asgi-csrf) Python package up to 100% code coverage. Here's [the pull request](https://github.com/simonw/asgi-csrf/issues/13).
 
@@ -76,3 +77,4 @@ I also added their badge to my project README, using the following Markdown:
 ```
 [![codecov](https://codecov.io/gh/simonw/asgi-csrf/branch/main/graph/badge.svg)](https://codecov.io/gh/simonw/asgi-csrf)
 ```
+<!-- {% endraw %} -->

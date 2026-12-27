@@ -1,4 +1,5 @@
 # Using just with Django
+<!-- {% raw %} -->
 
 Jeff Triplett [convinced me](https://twitter.com/webology/status/1532860591307726851) to take a look at [just](https://github.com/casey/just) as a command automation tool - sort of an alternative to Make, except with a focus on commands rather than managing build dependencies.
 
@@ -106,3 +107,4 @@ To run `./manage.py shell`:
 I found Jeff's [scripts-to-rule-them-all](https://github.com/jefftriplett/scripts-to-rule-them-all) example really helpful in learning how to use `just`.
 
 The [official README](https://github.com/casey/just/blob/master/README.md) is excellent.
+<!-- {% endraw %} -->

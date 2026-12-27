@@ -1,4 +1,5 @@
 # Using pytest and Playwright to test a JavaScript web application
+<!-- {% raw %} -->
 
 I [decided to add](https://github.com/simonw/datasette-lite/issues/35) automated tests to my [Datasette Lite](https://simonwillison.net/2022/May/4/datasette-lite/) project. Datasette Lite bundles my Datasette Python web application as a client-side application running inside WebAssembly using Pyodide.
 
@@ -214,3 +215,4 @@ jobs:
 pytest-playwright==0.3.0
 playwright==1.24.0
 ```
+<!-- {% endraw %} -->

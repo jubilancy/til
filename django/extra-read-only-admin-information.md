@@ -1,4 +1,5 @@
 # Adding extra read-only information to a Django admin change page
+<!-- {% raw %} -->
 
 I figured out this pattern today for adding templated extra blocks of information to the Django admin change page for an object.
 
@@ -40,3 +41,4 @@ That's it! `recent_calls` is marked as a read-only field, then implemented as a 
     <p><a href="/admin/core/location/{{ call.location.id }}/change/">{{ call.location }}</a> on {{ call.created_at }}</p>
 {% endfor %}
 ```
+<!-- {% endraw %} -->

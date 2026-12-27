@@ -1,4 +1,5 @@
 # Conditionally creating directories in cookiecutter
+<!-- {% raw %} -->
 
 I wanted my [datasette-plugin](https://github.com/simonw/datasette-plugin) cookiecutter template to create empty `static` and `templates` directories if the user replied `y` to the `include_static_directory` and `include_templates_directory` prompts.
 
@@ -34,3 +35,4 @@ if include_templates_directory:
 ```
 
 Note that these scripts are run through the cookiecutter Jinja template system, so they can use `{{ }}` Jinja syntax to read cookiecutter inputs.
+<!-- {% endraw %} -->

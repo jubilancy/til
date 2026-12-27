@@ -1,4 +1,5 @@
 # actions/setup-python caching for setup.py projects
+<!-- {% raw %} -->
 
 I used to use a combination of `actions/setup-python` and `actions/cache` in all of my Python GitHub Actions projects in order to install Python dependencies via a cache, rather than hitting PyPI to download copies every time.
 
@@ -52,3 +53,4 @@ jobs:
         pytest
 ```
 I updated my various cookiecutter templates to use this new pattern in [this issue](https://github.com/simonw/click-app/issues/6).
+<!-- {% endraw %} -->

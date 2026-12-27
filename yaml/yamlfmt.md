@@ -1,4 +1,5 @@
 # Auto-formatting YAML files with yamlfmt
+<!-- {% raw %} -->
 
 I decided to see if there was an equivalent of [Black](https://pypi.org/project/black/) or [Prettier](https://prettier.io/) for YAML files. I found [yamlfmt](https://github.com/google/yamlfmt) from Google.
 
@@ -134,3 +135,4 @@ Output:
 
 .github/workflows/publish.yml
 ```
+<!-- {% endraw %} -->
